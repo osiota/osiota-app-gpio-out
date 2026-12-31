@@ -16,7 +16,7 @@
   "devDependencies": {
     "mockery": "^2.1.0",
     "osiota-dev": "^1.2.13",
-    "tape": "^5.11.0"
+    "tape": "^5.12.0"
   },
   "author": "Simon Walz and others",
   "license": "MIT",
